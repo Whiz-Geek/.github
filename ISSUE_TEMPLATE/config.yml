@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Security vulnerability
+    url: mailto:whizgeek.official@gmail.com
+    about: Please report security issues privately by email, not as a public issue.
+  - name: Business enquiries
+    url: https://sites.google.com/view/whizgeek
+    about: Interested in our software, web, mobile, design, or cloud services?
