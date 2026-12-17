@@ -37,8 +37,8 @@ Whiz Geek is a startup focused on **Research and Development (R&D)** in technolo
 ## Get in Touch
 
 - 📧 Email: [whizgeek.official@gmail.com](mailto:whizgeek.official@gmail.com)
-- 📞 Phone: +91 98458 83192
-- 🌍 Website: [sites.google.com/view/whizgeek](https://sites.google.com/view/whizgeek)
+- 📞 Phone: +91 9845883192
+- 🌍 Website: [https://whizgeek.netlify.app/](https://whizgeek.netlify.app/)
 - 💼 LinkedIn: [linkedin.com/company/whiz-geek](https://www.linkedin.com/company/whiz-geek/)
 - 📍 Address: Uttarahalli, Bangalore 560061
 
